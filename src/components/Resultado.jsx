@@ -29,7 +29,7 @@ const Tabela=({resultado})=>{
     }else{
         return(
             <>
-                <td>Obesidade Grau1</td>
+                <td>Obesidade Grau - 1</td>
                 <td>Maior ou igual 40</td>
             </>
         )
