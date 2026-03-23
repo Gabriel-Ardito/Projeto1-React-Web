@@ -1,4 +1,5 @@
-
+import '../css/global.css'
+import '../css/resultado.css'
 //Desestruturando o resultado para pegar o valor
 const Tabela=({resultado})=>{
    const valor=parseFloat(resultado);
